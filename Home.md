@@ -1,3 +1,3 @@
 Welcome to the risk-imperium wiki!
 
-<img width="1236" height="824" alt="the-imperium-banner" src="https://github.com/user-attachments/assets/151cb66d-e395-4921-9139-945b3d0f04f7" />
+<img width="936" height="524" alt="the-imperium-banner" src="https://github.com/user-attachments/assets/151cb66d-e395-4921-9139-945b3d0f04f7" />
