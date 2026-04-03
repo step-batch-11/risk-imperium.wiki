@@ -1,6 +1,8 @@
-## 📘 Wiki
+## 📚 Wiki Navigation
 
-- [🏠 Home](Home)
-- [📜 Rules](Rules)
-- [🎲 How to play](How-to-play)
-- [🔄 Game Flow](Flow)
+- 🏠 [Home](Home)
+- 👥 [Contributors](Contributors)
+- 🔄 [Flow](Flow)
+- 🎮 [How to Play](How-to-play)
+- 📜 [Rules](Rules)
+- 🧭 [User Journey](User-journey)
