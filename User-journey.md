@@ -1,0 +1,1 @@
+<img width="1649" height="11154" alt="user-journey-flow-chart" src="https://github.com/user-attachments/assets/b956e09a-8475-4aaf-be61-338bbba004f4" />
