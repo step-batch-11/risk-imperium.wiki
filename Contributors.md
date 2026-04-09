@@ -6,4 +6,4 @@
 * Peddakota Bhargavi
 * Dasari Karthik
 * Ibrahim Badusha K K
-* Adarsh Prabhakaran
+* Adarsh P.
