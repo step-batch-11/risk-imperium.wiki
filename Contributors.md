@@ -1,4 +1,4 @@
-* Marthala Lakshami Charitha
+* Marthala Lakshmi Charitha
 * Abhay Pratap Singh
 * Himanshu Jaguri
 * Amisha Rawat
